@@ -1,5 +1,8 @@
+<br>
+
 # Phase 5 — Lesson 8: Thread Safety in Spring Services
 
+<br>
 <br>
 
 ## 1. What You Will Learn
@@ -622,26 +625,3 @@ Because server threads are reused for different requests. A value left behind ca
 No. It only coordinates threads using the same lock in the same JVM.
 
 <br>
-
-## 14. What You Should Understand Before Moving On
-
-- [ ] I understand why Spring singleton beans are shared by request threads.
-- [ ] I can explain shared mutable state.
-- [ ] I understand why stateless services are a good default.
-- [ ] I understand how immutable objects help.
-- [ ] I know when `synchronized` can protect shared state.
-- [ ] I understand what AtomicInteger does and what it does not do.
-- [ ] I understand why ConcurrentHashMap is useful.
-- [ ] I know why ConcurrentHashMap does not make mutable values thread-safe.
-- [ ] I understand ThreadLocal and why cleanup is important.
-- [ ] I know that JVM-local tools do not coordinate multiple application instances.
-
-<br>
-
-## 15. What Comes Next?
-
-In Lesson 9, we will study **Handling Slow and Unresponsive Operations**.
-
-We will learn about timeouts, cancellation, interruption, cancellation propagation, and graceful degradation.
-
-These concepts matter when Turf depends on external services such as payment providers, SMS providers, or other APIs that may respond slowly or stop responding.
