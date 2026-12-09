@@ -1,5 +1,8 @@
+<br>
+
 # Java and Spring Boot Concurrency: What It Handles, What It Cannot Handle, and Why the Database Matters
 
+<br>
 <br>
 
 ## 1. Why Are We Studying This?
@@ -449,9 +452,3 @@ Try answering these without looking back.
 5. No. An external provider operation is outside the database transaction and needs its own reliability and recovery design.
 
 <br>
-
-## 12. Next Lesson
-
-**Phase 6 — Lesson 1: Database Transactions and ACID Properties**
-
-We'll start with the foundation: what a transaction is, why databases need transactions, and how Atomicity, Consistency, Isolation, and Durability protect business data.
